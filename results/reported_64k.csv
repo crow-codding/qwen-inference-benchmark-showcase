@@ -1,0 +1,2 @@
+input_tokens,baseline_ttft_ms,candidate_ttft_ms,baseline_output_tps,candidate_output_tps
+65536,10807,5472,57.48,81.93

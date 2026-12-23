@@ -1,0 +1,11 @@
+[
+  {
+    "input_tokens": 65536,
+    "baseline_ttft_ms": 10807.0,
+    "candidate_ttft_ms": 5472.0,
+    "baseline_output_tps": 57.48,
+    "candidate_output_tps": 81.93,
+    "ttft_reduction_pct": 49.37,
+    "throughput_increase_pct": 42.54
+  }
+]

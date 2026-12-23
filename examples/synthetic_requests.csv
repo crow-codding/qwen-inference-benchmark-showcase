@@ -1,0 +1,13 @@
+input_tokens,variant,request_id,ttft_ms,output_tokens,elapsed_ms
+4096,baseline,b1,290,256,1800
+4096,baseline,b2,300,256,1850
+4096,baseline,b3,320,256,1900
+4096,candidate,c1,280,256,1780
+4096,candidate,c2,290,256,1810
+4096,candidate,c3,310,256,1850
+16384,baseline,b1,1250,256,3000
+16384,baseline,b2,1300,256,3120
+16384,baseline,b3,1350,256,3250
+16384,candidate,c1,1000,256,2700
+16384,candidate,c2,1050,256,2800
+16384,candidate,c3,1100,256,2900

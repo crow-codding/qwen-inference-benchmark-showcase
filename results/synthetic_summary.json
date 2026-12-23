@@ -1,0 +1,38 @@
+{
+  "4096": {
+    "baseline": {
+      "requests": 3,
+      "ttft_p50_ms": 300.0,
+      "ttft_p95_ms": 320.0,
+      "output_tokens_per_s_p50": 138.378
+    },
+    "candidate": {
+      "requests": 3,
+      "ttft_p50_ms": 290.0,
+      "ttft_p95_ms": 310.0,
+      "output_tokens_per_s_p50": 141.436
+    },
+    "delta": {
+      "ttft_reduction_pct": 3.33,
+      "throughput_increase_pct": 2.21
+    }
+  },
+  "16384": {
+    "baseline": {
+      "requests": 3,
+      "ttft_p50_ms": 1300.0,
+      "ttft_p95_ms": 1350.0,
+      "output_tokens_per_s_p50": 82.051
+    },
+    "candidate": {
+      "requests": 3,
+      "ttft_p50_ms": 1050.0,
+      "ttft_p95_ms": 1100.0,
+      "output_tokens_per_s_p50": 91.429
+    },
+    "delta": {
+      "ttft_reduction_pct": 19.23,
+      "throughput_increase_pct": 11.43
+    }
+  }
+}
